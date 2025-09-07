@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: 'Patrick Hand', cursive;
+  background: url("Artboard 1.jpg") no-repeat center center fixed;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: flex-start; /* đẩy box sang trái */
+  align-items: center;
+}
+.wish-box {
+  width: 55%;              /* vừa khung trái */
+  margin-left: 5%;         /* canh vào giữa khung nền be */
+  margin-top: -15%;       /* 👈 thêm dòng này để xích khung lên */
+  padding: 40px 30px;
+  background: transparent; /* để lộ khung be gốc */
+  color: #5c2c40;
+  text-align: left;
+}
+
+.wish-box h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+  color: #ff4081;
+  text-align: center;
+  text-shadow: 1px 1px white;
+}
+
+.wish-box p {
+  font-size: 30px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.hedgehog-fly {
+  position: absolute;
+  left: 72%;        /* canh bên trái khung */
+  top: 18%;        /* chỉnh cao thấp */
+  width: 340px;
+  animation: floatUpDown 3s ease-in-out infinite;
+  z-index: 2;
+}
+
+@keyframes floatUpDown {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+
+#candle-area {
+  margin-top: 40px;
+  text-align: center;
+}
+
+#candle {
+  width: 80px;
+  height: auto;
+}
+
+#smoke {
+  width: 60px;
+  margin-top: -20px;
+}
+
+#blowBtn {
+  position: absolute;
+  left: 52%;       /* kế bên bánh */
+  top: 80%;        /* cùng chiều cao với bánh */
+  transform: translate(-50%, -50%);
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #ff99cc;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  z-index: 4;
+}
+
+#blowBtn:hover {
+  background-color: #ff66b2;
+}
+
+#candle {
+  width: 300px; /* hoặc to hơn: 120px, 150px tuỳ ý */
+  position: absolute;
+  left: 40%;  /* chỉnh lại vị trí gần Nhím */
+  top: 52%;
+  transform: translateX(-50%);
+  z-index: 3;
+}

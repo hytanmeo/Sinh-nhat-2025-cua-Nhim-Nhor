@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🎉 Lời chúc sinh nhật 🎉</title>
+  <link rel="stylesheet" href="wish.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="wish-box">
+    <h1>💖 Happy Birthday Nhím iuuu 🎉🦔</h1>
+    <p>
+      Chúc Nhím tuổi mới thật rực rỡ, lúc nào cũng ngập tràn niềm vui và tiếng cười.
+      Mong con đường Nhím chọn sẽ luôn thuận lợi, những ước mơ và dự định sớm thành hiện thực.
+    </p>
+    <p>
+      Chúc Nhím ngày càng tự tin hơn, gặp được nhiều cơ hội mới, nhiều may mắn 
+      và gặp gỡ nhiều người tốt bụng đồng hành. Chúc Nhím lúc nào cũng khoẻ mạnh, tích cực 
+      và có thêm nhiều kỷ niệm đẹp trong tuổi mới này.
+    </p>
+    <p>
+      Và chúc Nhím luôn được nhiều người yêu thương, quý mến, có thêm tài lộc, tình cảm 
+      lúc nào cũng ngọt ngào rạo rực >:))).
+    </p>
+    <p>
+      Nói chung là chúc Nhím sẽ viết thêm nhiều trang thật đẹp trong câu chuyện của riêng mình 💖.
+    </p>
+  </div>
+  
+  <img src="nhim.png" alt="Nhím Nhor" class="hedgehog-fly">
+
+  <!-- 🎂 Bánh kem -->
+  <div class="cake-area">
+    <img id="candle" src="conen.png" alt="Bánh kem đang cháy" />
+  </div>
+
+  <!-- 🎂 Nút thổi nến -->
+  <button id="blowBtn" class="cta-btn">🎂 Thổi nến điiii</button>
+
+  <!-- 🔊 Âm thanh -->
+  <audio id="bgMusic" src="birthday.mp3" preload="auto"></audio>
+  <audio id="blowSound" src="thoiken.mp3" preload="auto"></audio>
+  <audio id="cheerSound" src="hpbd.mp3" preload="auto"></audio>
+
+  <!-- 🧠 Script -->
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      const bgMusic = document.getElementById("bgMusic");
+      const candle = document.getElementById("candle");
+      const blowBtn = document.getElementById("blowBtn");
+      const blowSound = document.getElementById("blowSound");
+      const cheerSound = document.getElementById("cheerSound");
+
+      blowBtn.addEventListener("click", () => {
+        // 🔥 Đổi ảnh nến tắt
+        candle.src = "tatnen.png";
+
+        // Ẩn nút
+        blowBtn.style.display = "none";
+
+        // ✅ Phát đồng thời 3 âm thanh
+        bgMusic.currentTime = 0;
+        blowSound.currentTime = 0;
+        cheerSound.currentTime = 0;
+
+        bgMusic.play();
+        blowSound.play();
+        cheerSound.play();
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🎂 Nhím Nhor's Day</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- COUNTDOWN -->
+  <div id="countdown-container">
+    <h1>🎉 Sắp tới sinh nhật Nhím Nhor ròiiii! 🎉</h1>
+    <h2>Nhím Nhor sẽ có mặt lúc 00:00 ngày 09/09/2025</h2>
+    <div id="countdown"></div>
+
+    <!-- CTA -->
+    <button id="openGiftBtn" class="cta-btn">🎁 Mở quà của Hy Tần</button>
+  </div>
+
+  <!-- Floating heart button -->
+  <button id="heartBtn" class="heart-btn">💖 Thả tim 5 lần để Nhím Nhor bay nhanh hơn</button>
+
+  <!-- CẢNH NỀN -->
+  <div class="sky">
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+    <div class="cloud cloud4"></div>
+    <div class="cloud cloud5"></div>
+    <div class="cloud cloud6"></div>
+
+    <div class="scene">
+      <img src="co.png" class="grass" />
+      <div id="hedgehog-wrapper">
+        <img src="nhim.png" id="hedgehog" />
+        <div class="speech-bubble" id="speech">Nhím Nhor đang bay</div>
+      </div>
+      <img src="qua.png" class="gifts" />
+    </div>
+  </div>
+
+  <!-- ÂM THANH -->
+  <audio id="notYetSound" src="notyet.mp3" preload="auto"></audio>
+  <audio id="openGiftSfx" src="open.mp3" preload="auto"></audio>
+  <!-- Nhạc nền -->
+  <audio id="bgm" src="tiramisu.mp3" preload="auto" loop></audio>
+  <button id="musicToggle" class="music-btn">🔇</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
